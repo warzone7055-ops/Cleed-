@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CleedBot — Discord Security Bot Preview &amp; Download</title>
+    <meta name="description" content="Interactive mobile-first preview and downloadable Python Discord bot package with Music, Bleed Utils, Protect Role, Antinuke, Auto-Mod, Night/Lock/Panic, Logging, Tickets, JTC, Giveaways w/ Hackwin, Verification, and 25 HD monochrome animated emojis." />
+    <meta property="og:title" content="CleedBot — Monochrome Discord Bot Studio" />
+    <meta property="og:description" content="Preview monochrome CleedBot embeds, 3-level Helpdesk, Music, Bleed Utils, strict Jail, 25 HD animated emojis, and download the complete Python + SQLite bot ZIP." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#18181B" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="CleedBot" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar" role="banner">
+      <a href="#preview" class="brand" id="brandLink" aria-label="CleedBot Home">CleedBot</a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link active" data-tab="preview">Preview</button>
+        <button type="button" class="nav-link" data-tab="commands">Commands</button>
+        <button type="button" class="nav-link" data-tab="emojis">Emojis</button>
+        <button type="button" class="nav-link" data-tab="files">Files</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" id="installBtn" class="btn btn-ghost" hidden aria-label="Install CleedBot App">
+          Install App
+        </button>
+        <a href="/api/download-zip" download="CleedBot.zip" class="btn btn-primary" id="topDownloadBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download ZIP</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="container" id="mainContent">
+      <!-- Tab 1: Live Discord Preview -->
+      <section id="tab-preview" class="tab-panel active" aria-label="Live Discord Preview">
+        <div class="hero-intro">
+          <div>
+            <h1>CleedBot Suite</h1>
+            <p class="subtitle">Pure monochrome Python + SQLite Discord bot with 3-level Helpdesk, Music, Bleed Utils, Protect Role, Antinuke, strict Jail, Giveaways w/ Hackwin, Free Animated, and 25 HD animated emojis.</p>
+          </div>
+          <div class="meta-strip">
+            <span>Prefix <code>%</code></span>
+            <span aria-hidden="true">·</span>
+            <span>SQLite Database</span>
+            <span aria-hidden="true">·</span>
+            <span>Monochrome UI</span>
+            <span aria-hidden="true">·</span>
+            <span>Test Server <code>1586741785655509168</code></span>
+            <span aria-hidden="true">·</span>
+            <span>By SuperX\C</span>
+          </div>
+        </div>
+
+        <div class="preview-grid">
+          <!-- Left column: Discord Bot Profile Card matching screenshot 1 -->
+          <aside class="profile-card" aria-label="CleedBot Discord Profile">
+            <div class="profile-banner">
+              <img src="/assets/images/cleedbot-banner.jpg" alt="CleedBot warm neutral architectural banner" referrerpolicy="no-referrer" />
+            </div>
+            <div class="profile-body">
+              <div class="avatar-wrap">
+                <img src="/assets/images/cleedbot-avatar.jpg" alt="CleedBot avatar shield" class="bot-avatar-lg" referrerpolicy="no-referrer" />
+                <span class="vr-status" title="Online on Discord VR" aria-label="Online with green VR headset status">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M5 7C3.3 7 2 8.3 2 10v4.5C2 16.4 3.6 18 5.5 18h2.6c1.2 0 2.3-.7 2.8-1.8l.4-.8c.3-.6 1.1-.6 1.4 0l.4.8c.5 1.1 1.6 1.8 2.8 1.8h2.6c1.9 0 3.5-1.6 3.5-3.5V10c0-1.7-1.3-3-3-3H5zm2.2 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm9.6 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>
+                  </svg>
+                </span>
+              </div>
+
+              <div class="profile-identity">
+                <div class="profile-name-row">
+                  <h2>CleedBot</h2>
+                  <span class="app-tag">APP</span>
+                </div>
+                <div class="profile-handle">cleedbot#0001 · Python + SQLite</div>
+              </div>
+
+              <div class="activity-box" id="activityBox" aria-live="polite">
+                <div class="activity-label">Listening to</div>
+                <div class="activity-text" id="rotatingStatus">Create  By  SuperX\C</div>
+                <div class="activity-foot">
+                  <span>Rotates every 5s</span>
+                  <button type="button" class="text-btn" id="stepStatusBtn">Switch now</button>
+                </div>
+              </div>
+
+              <div class="profile-section">
+                <div class="section-label">Bio</div>
+                <p class="profile-bio">All-in-one Discord bot by SuperX\C. Monochrome minimal embeds, Music player, Bleed utility &amp; mod commands, strict Jail hierarchy, Hackwin giveaways, and SQLite persistence.</p>
+              </div>
+
+              <div class="profile-section">
+                <div class="section-label">Quick Preview Commands</div>
+                <div class="cmd-chips" id="quickCmdBar" role="group" aria-label="Quick bot command previews"></div>
+              </div>
+
+              <div class="profile-section">
+                <div class="section-label">Auto-Managed Roles</div>
+                <div class="roles-list" id="profileRolesList"></div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right column: Discord Chat & Bleed-style Embed Simulator matching screenshot 2 -->
+          <div class="discord-shell" aria-label="Discord Channel Simulator">
+            <div class="discord-header">
+              <div class="discord-channel-info">
+                <span class="hash-icon" aria-hidden="true">#</span>
+                <strong>general</strong>
+                <span class="discord-online-count">· 1 Online (VR)</span>
+              </div>
+              <button type="button" class="text-btn" id="clearChatBtn">Reset view</button>
+            </div>
+
+            <div class="discord-feed" id="discordFeed" role="log" aria-live="polite" aria-label="Bot message history"></div>
+
+            <form class="discord-input-bar" id="cmdForm" autocomplete="off">
+              <label for="cmdInput" class="sr-only">Type a bot command</label>
+              <input
+                type="text"
+                id="cmdInput"
+                placeholder="Try /help, /play, /userinfo, /jail, /hackwin, /freeanimated..."
+                aria-label="Enter Discord command"
+              />
+              <button type="submit" class="btn btn-primary btn-send">Run</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 2: Commands & Security Rules -->
+      <section id="tab-commands" class="tab-panel" aria-label="Commands and Security Rules">
+        <div class="section-head">
+          <div>
+            <h2>Commands &amp; Security Rules</h2>
+            <p class="subtitle">Every slash and prefix command included in the downloadable Python bot, plus strict Antinuke and Quarantine rules.</p>
+          </div>
+          <label class="search-wrap" aria-label="Search commands">
+            <input type="search" id="cmdSearch" placeholder="Search commands..." />
+          </label>
+        </div>
+
+        <div class="filter-bar" id="cmdFilterBar" role="tablist" aria-label="Command sub-categories"></div>
+
+        <div id="commandsContainer" class="commands-stack"></div>
+
+        <div class="rules-grid">
+          <article class="rule-card">
+            <h3>Antinuke Triggers (8 Monitored)</h3>
+            <ol id="triggersList" class="clean-list"></ol>
+          </article>
+          <article class="rule-card">
+            <h3>Core Antinuke Rules</h3>
+            <ol id="antinukeRulesList" class="clean-list"></ol>
+          </article>
+          <article class="rule-card">
+            <h3>Quarantine Rules</h3>
+            <ol id="quarantineRulesList" class="clean-list"></ol>
+          </article>
+          <article class="rule-card">
+            <h3>Proxy Staff Prefix Commands</h3>
+            <div class="proxy-group">
+              <div class="proxy-title">© category admin</div>
+              <div class="mono-list" id="catAdminList"></div>
+            </div>
+            <div class="proxy-group">
+              <div class="proxy-title">© vc admin</div>
+              <div class="mono-list" id="vcAdminList"></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Tab 3: 25 Animated HD Emojis -->
+      <section id="tab-emojis" class="tab-panel" aria-label="25 Animated HD Emojis">
+        <div class="section-head">
+          <div>
+            <h2>25 HD Monochrome Animated Emojis</h2>
+            <p class="subtitle">Sharp 128×128 anti-aliased pure monochrome GIFs auto-uploaded via <code>/setupemojis</code>. Toggle between vector icons and the actual animated GIF files bundled in the ZIP.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="Emoji preview format">
+            <button type="button" class="seg-btn active" data-format="svg">HD Preview</button>
+            <button type="button" class="seg-btn" data-format="gif">Discord GIF</button>
+          </div>
+        </div>
+
+        <div class="emoji-grid" id="emojiGrid"></div>
+      </section>
+
+      <!-- Tab 4: Source Files & ZIP Download -->
+      <section id="tab-files" class="tab-panel" aria-label="Project Files and ZIP Download">
+        <div class="download-hero">
+          <div>
+            <h2>Download CleedBot.zip</h2>
+            <p class="subtitle" id="zipSummary">Includes complete Python source code, SQLite database layer, 17 cogs, 25 HD monochrome animated GIF emojis, and setup guide.</p>
+          </div>
+          <a href="/api/download-zip" download="CleedBot.zip" class="btn btn-primary btn-lg">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download CleedBot.zip</span>
+          </a>
+        </div>
+
+        <div class="files-grid">
+          <div class="file-tree-card">
+            <h3>Package Contents</h3>
+            <div id="fileTree" class="file-tree" role="list"></div>
+          </div>
+          <div class="code-viewer-card">
+            <div class="code-viewer-head">
+              <span id="activeFileName" class="code-filename">CleedBot/bot.py</span>
+              <button type="button" class="text-btn" id="copyCodeBtn">Copy code</button>
+            </div>
+            <div id="codeViewerBody" class="code-viewer-body">
+              <pre><code id="codeContent">Select a file to inspect its code.</code></pre>
+            </div>
+          </div>
+        </div>
+
+        <div class="setup-steps-card">
+          <h3>Quick Run Guide (PC or Android Termux)</h3>
+          <ol class="clean-list">
+            <li>Extract <code>CleedBot.zip</code> and open a terminal inside the <code>CleedBot</code> folder.</li>
+            <li>Install dependencies with <code>pip install -r requirements.txt</code>.</li>
+            <li>Copy <code>.env.example</code> to <code>.env</code> and fill in your <code>DISCORD_TOKEN</code> and <code>OWNER_ID</code> (<code>TEST_GUILD_ID=1586741785655509168</code> is pre-filled for instant slash sync).</li>
+            <li>Enable Presence, Server Members, and Message Content intents in the Discord Developer Portal.</li>
+            <li>Start the bot with <code>python bot.py</code>, then run <code>/setupemojis</code> and <code>/setuprole</code> in your server.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile-First Bottom Tab Navigation -->
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+      <button type="button" class="bottom-tab active" data-tab="preview" aria-label="Preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <span>Preview</span>
+      </button>
+      <button type="button" class="bottom-tab" data-tab="commands" aria-label="Commands">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/>
+          <line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+        </svg>
+        <span>Commands</span>
+      </button>
+      <button type="button" class="bottom-tab" data-tab="emojis" aria-label="Emojis">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+          <line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/>
+        </svg>
+        <span>Emojis</span>
+      </button>
+      <button type="button" class="bottom-tab" data-tab="files" aria-label="Files and Download">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        <span>ZIP</span>
+      </button>
+    </nav>
+
+    <!-- iOS Install Guide Modal -->
+    <div id="iosModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="iosModalTitle">
+      <div class="modal-card">
+        <h3 id="iosModalTitle">Install CleedBot on iPhone / iPad</h3>
+        <p>Tap the <strong>Share</strong> icon in Safari, then choose <strong>Add to Home Screen</strong>.</p>
+        <button type="button" class="btn btn-primary" id="closeIosModalBtn">Done</button>
+      </div>
+    </div>
+
+    <!-- Offline Notice -->
+    <div id="offlineBanner" class="offline-banner" hidden role="status">
+      Offline mode — cached preview available.
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+    <script src="/emojis.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
